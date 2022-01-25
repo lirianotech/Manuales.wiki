@@ -13,5 +13,8 @@
 ***
 ## Mover Bases de datos de Exchenge Server
 
+**Si el nombre de la base de datos contiene espacio se coloca la Doble comilla y si también se van a mover los Log de la Bases de datos.**
 Move-DatabasePath –Identity "ExchengeDatabaseName" –EdbFilePath "F:\FolderDB\ExchengeDatabaseName.edb" –LogFolderPath F:\FolderDB\LogDB
+
+
 ***
