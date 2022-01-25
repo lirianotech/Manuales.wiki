@@ -22,7 +22,7 @@
 ***
 ***
 ## Habilitar agente de filtrado de correo no existente
-******************************************************
+
 #### Ver la configuración y si esta habilitado este recipiente de correo
 -# Get-RecipientFilterConfig | fl 
 #### Habilitarlo
