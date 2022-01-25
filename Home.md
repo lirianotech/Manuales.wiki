@@ -23,12 +23,11 @@
 ***
 ## Habilitar agente de filtrado de correo no existente
 ******************************************************
---Ver la configuracion y si esta habilitado este recipiente de correo
+#### Ver la configuracion y si esta habilitado este recipiente de correo
 -# Get-RecipientFilterConfig | fl 
-
---Habilitarlo
+#### Habilitarlo
 -# Set-RecipientFilterConfig - RecipientValidationEnabled $true
 
---Reiniciar el Servicios de Transporte para aplicar la configuracion
+#### Reiniciar el Servicios de Transporte para aplicar la configuracion
 -# Restart-Service MSExchengeTransport
 ***
