@@ -20,3 +20,10 @@
 #### Si Solo se va mover la Base de datos 
 -# Move-DatabasePath –Identity "ExchengeDatabaseName" –EdbFilePath "F:\FolderDB\ExchengeDatabaseName.edb"
 ***
+***
+## Habilitar agente de filtrado de correo no existente
+******************************************************
+Get-RecipientFilterConfig | fl    --Ver la configuracion y si esta habilitado este recipiente de correo
+Set-RecipientFilterConfig - RecipientValidationEnabled $true   --Habilitarlo
+Restart-Service MSExchengeTransport  --Reiniciar el Servicios de Transporte para aplicar la configuracion
+***
