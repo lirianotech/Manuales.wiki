@@ -1,7 +1,5 @@
-**# Bienvenidos! Manuales de Procesos LirianoTech**
+# Bienvenidos! Manuales de Procesos LirianoTech
 ***
-
-
 
 **## Pasos para la Activación de Windows Server 2016 y 2019**
 
