@@ -3,11 +3,11 @@
 
 ## Pasos para la Activación de Windows Server 2016 y 2019
 
-### 1- Abrir la consola de PowerShell
-### 2- Ejecutar el Comando **slmgr.vbs -upk** para eliminar la clave de activación que trae el sistemas por defecto.
+#### 1- Abrir la consola de PowerShell
+#### 2- Ejecutar el Comando **slmgr.vbs -upk** para eliminar la clave de activación que trae el sistemas por defecto.
    **slmgr.vbs -upk**
-### 3- Ejecutar el comando de activación de la nueva clave de activación **slmgr.vbs -ipk.**
+#### 3- Ejecutar el comando de activación de la nueva clave de activación **slmgr.vbs -ipk.**
   **slmgr.vbs -ipk XXXXX-XXXXX-.......**
-### 4- Ejecutar el comando **slmgr.vbs -ato** para la activación del sistema.
+#### 4- Ejecutar el comando **slmgr.vbs -ato** para la activación del sistema.
    #**slmgr.vbs -ato**
 ***
