@@ -1,4 +1,6 @@
 **# Bienvenidos! Manuales de Procesos LirianoTech**
+***
+
 
 
 **## Pasos para la Activación de Windows Server 2016 y 2019**
@@ -10,3 +12,4 @@
   ###  **slmgr.vbs -ipk XXXXX-XXXXX-.......**
 4- ## Ejecutar el comando **slmgr.vbs -ato** para la activación del sistema.
    ### **slmgr.vbs -ato**
+***
