@@ -11,3 +11,7 @@
 #### 4- Ejecutar el comando **slmgr.vbs -ato** para la activación del sistema.
    **# slmgr.vbs -ato**
 ***
+## Mover Bases de datos de Exchenge Server
+
+Move-DatabasePath –Identity "ExchengeDatabaseName" –EdbFilePath "F:\FolderDB\ExchengeDatabaseName.edb" –LogFolderPath F:\FolderDB\LogDB
+***
