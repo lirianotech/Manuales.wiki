@@ -5,9 +5,9 @@
 
 #### 1- Abrir la consola de PowerShell
 #### 2- Ejecutar el Comando **slmgr.vbs -upk** para eliminar la clave de activación que trae el sistemas por defecto.
-   **slmgr.vbs -upk**
+   **# slmgr.vbs -upk**
 #### 3- Ejecutar el comando de activación de la nueva clave de activación **slmgr.vbs -ipk.**
-  **slmgr.vbs -ipk XXXXX-XXXXX-.......**
+  **# slmgr.vbs -ipk XXXXX-XXXXX-.......**
 #### 4- Ejecutar el comando **slmgr.vbs -ato** para la activación del sistema.
-   #**slmgr.vbs -ato**
+   **# slmgr.vbs -ato**
 ***
