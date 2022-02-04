@@ -3,7 +3,7 @@
 ## Configuración de Reglas de IPTABLES
 * Ver todas las reglas 
   > iptables -nL
-* Borrar reglas DE iptables: 
+* Borrar reglas DE iptables según el numero de línea (Eje: el 3 Significa que se borrara la linea 3): 
   > iptables -D INPUT 3
 * Borrar todas las reglas:
   > iptables -F
