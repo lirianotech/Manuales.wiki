@@ -1,1 +1,1 @@
-Procesos de configuración de Linux - Distribuciones
+# Procesos de configuración de Linux - Distribuciones
