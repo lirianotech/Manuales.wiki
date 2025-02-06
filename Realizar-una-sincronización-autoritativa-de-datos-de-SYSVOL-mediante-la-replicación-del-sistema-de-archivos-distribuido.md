@@ -12,3 +12,5 @@ Pasos para realizar una sincronización autoritativa de datos de la carpeta SYSV
 12- Luego en PROMESEVSADC02 ejecutar el commando " dfsrdiag /pollad "
 13- En el PROMESEVSADC01 ejecutar el commando - "repadmin /syncall /APed"
 14- en PROMESEVSADC02 ejecutar el commando "dfsrdiag /pollad"
+
+Link de Ayuda: https://www.dell.com/support/kbdoc/es-co/000207115/c%C3%B3mo-realizar-una-sincronizaci%C3%B3n-autoritativa-de-datos-de-sysvol-mediante-la-replicaci%C3%B3n-del-sistema-de-archivos-distribuido
